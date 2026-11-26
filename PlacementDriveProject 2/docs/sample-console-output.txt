@@ -1,0 +1,59 @@
+ILLUSTRATIVE OUTPUT – YOUR ACTUAL COUNTS MAY DIFFER IF YOU CHANGE THE SAMPLE DATA
+
+===== UNIVERSITY PLACEMENT DRIVE SYSTEM =====
+1. Add student
+2. Add company
+3. View students and companies
+4. Run concurrent shortlisting
+5. Company-wise shortlist report
+6. Student-wise eligible companies
+0. Exit
+Enter choice: 4
+Worker pool-1-thread-1 processed TechNova
+Worker pool-1-thread-2 processed WebWorks
+Worker pool-1-thread-3 processed DataSphere
+
+SHORTLISTING COMPLETED
+
+Company: TechNova | Applicants: 5 | Eligible: 3 | Rejected: 2
+Top candidates:
+  Diya Verma | CGPA: 9.10 | Matched skills: [Java, SQL]
+  Aarav Sharma | CGPA: 8.70 | Matched skills: [Java, SQL]
+  Meera Gupta | CGPA: 8.20 | Matched skills: [Java, SQL]
+[CONSOLE NOTIFICATION to TechNova] 3 students shortlisted.
+
+Company: WebWorks | Applicants: 5 | Eligible: 2 | Rejected: 3
+Top candidates:
+  Aarav Sharma | CGPA: 8.70 | Matched skills: [CSS, HTML]
+  Kabir Singh | CGPA: 7.40 | Matched skills: [CSS, HTML]
+[CONSOLE NOTIFICATION to WebWorks] 2 students shortlisted.
+
+Company: DataSphere | Applicants: 5 | Eligible: 2 | Rejected: 3
+Top candidates:
+  Diya Verma | CGPA: 9.10 | Matched skills: [Python, SQL]
+  Meera Gupta | CGPA: 8.20 | Matched skills: [Python, SQL]
+[CONSOLE NOTIFICATION to DataSphere] 2 students shortlisted.
+
+NOTE: Worker output order is not guaranteed because the companies are processed concurrently.
+
+
+SCENARIO 2 – COMPANY-WISE REPORT AND STUDENT-WISE ELIGIBLE COMPANIES
+
+Enter choice: 5
+Enter company ID: 1
+
+COMPANY-WISE REPORT
+Diya Verma         CGPA: 9.10 | ELIGIBLE | Matched: [Java, SQL]
+Aarav Sharma       CGPA: 8.70 | ELIGIBLE | Matched: [Java, SQL]
+Meera Gupta        CGPA: 8.20 | ELIGIBLE | Matched: [Java, SQL]
+Kabir Singh        CGPA: 7.40 | REJECTED | Matched: []
+Rohan Das          CGPA: 6.90 | REJECTED | Matched: []
+
+Enter choice: 6
+Enter student ID: 101
+
+ELIGIBLE COMPANIES FOR STUDENT ID 101
+- TechNova (matched skills: [Java, SQL])
+- WebWorks (matched skills: [CSS, HTML])
+
+NOTE: This is example output for the supplied sample data. Capture your own actual console screenshots after running the application.
